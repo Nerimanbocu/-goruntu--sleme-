@@ -1,1 +1,1 @@
-# -goruntu--sleme-
+# -goruntu-ısleme-
